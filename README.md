@@ -2,7 +2,7 @@
 
 ### Cytometry in R - Starter Questions
 
-- Favorite Flurophore: Alexa Fluor 350
+- Favorite Fluorophore: Alexa Fluor 350
 
 - Previous Coding Experience: Intro to Python
 
